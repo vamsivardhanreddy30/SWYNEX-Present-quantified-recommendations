@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal,1904.5,1904.5,PASS,validation.py
+T02,Empty,0,0,PASS,validation.py
+T03,Invalid sales,False,False,PASS,validation.py
